@@ -1,0 +1,9 @@
+{
+	"id": "voice-memos",
+	"name": "Voice memos",
+	"version": "0.1.0",
+	"minAppVersion": "1.7.2",
+	"description": "Record, pause, play back and edit voice memos, iOS Voice Memos style, saved into a vault folder.",
+	"author": "lumen",
+	"isDesktopOnly": false
+}
